@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "averageRate": 7.2,
+    "margin": 2.8,
+    "volume": 162000000,
+    "conversionRate": 2.1,
+    "nplRatio": 3.1
+  },
+  "sensitivity": {
+    "rateChangeRange": { "min": -0.5, "max": 0.5, "step": 0.05, "unit": "%" },
+    "riskThresholdRange": { "min": 40, "max": 90, "step": 5, "label": "Max risk score accettato" },
+    "rateImpactOnConversion": -0.35,
+    "rateImpactOnMargin": 0.82,
+    "riskThresholdImpactOnVolume": -0.012,
+    "riskThresholdImpactOnNpl": -0.08
+  }
+}

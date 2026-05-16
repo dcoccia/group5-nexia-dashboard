@@ -1,0 +1,7 @@
+[
+  { "segment": "Molto basso", "riskRange": "0-20", "customers": 195000, "averageRate": 4.8, "volume": 520000000, "margin": 1.9, "nplRate": 0.4 },
+  { "segment": "Basso", "riskRange": "21-40", "customers": 240000, "averageRate": 5.9, "volume": 480000000, "margin": 2.4, "nplRate": 1.2 },
+  { "segment": "Medio", "riskRange": "41-60", "customers": 200000, "averageRate": 7.5, "volume": 420000000, "margin": 3.0, "nplRate": 3.1 },
+  { "segment": "Alto", "riskRange": "61-80", "customers": 115000, "averageRate": 9.8, "volume": 260000000, "margin": 3.8, "nplRate": 6.5 },
+  { "segment": "Molto alto", "riskRange": "81-100", "customers": 50000, "averageRate": 12.1, "volume": 120000000, "margin": 4.5, "nplRate": 11.2 }
+]

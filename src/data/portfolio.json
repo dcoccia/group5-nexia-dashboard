@@ -1,0 +1,24 @@
+{
+  "kpis": {
+    "totalPositions": { "value": 800000, "previousPeriod": 785000, "label": "Posizioni attive" },
+    "totalValue": { "value": 1800000000, "previousPeriod": 1750000000, "label": "Portafoglio totale" },
+    "averageRate": { "value": 7.2, "previousPeriod": 7.35, "label": "Tasso medio (TAN)", "unit": "%" },
+    "averageMargin": { "value": 2.8, "previousPeriod": 2.9, "label": "Margine medio", "unit": "%" },
+    "conversionRateDigital": { "value": 2.1, "previousPeriod": 1.9, "label": "Conversion rate digitale", "unit": "%" },
+    "nplRatio": { "value": 3.1, "previousPeriod": 3.3, "label": "NPL ratio", "unit": "%" }
+  },
+  "monthlyHistory": [
+    { "month": "2025-06", "averageRate": 7.8, "volume": 142000000, "margin": 3.1, "nplRatio": 3.5, "conversionRate": 1.5 },
+    { "month": "2025-07", "averageRate": 7.75, "volume": 138000000, "margin": 3.0, "nplRatio": 3.4, "conversionRate": 1.6 },
+    { "month": "2025-08", "averageRate": 7.7, "volume": 135000000, "margin": 3.0, "nplRatio": 3.4, "conversionRate": 1.6 },
+    { "month": "2025-09", "averageRate": 7.6, "volume": 140000000, "margin": 2.95, "nplRatio": 3.3, "conversionRate": 1.7 },
+    { "month": "2025-10", "averageRate": 7.55, "volume": 145000000, "margin": 2.95, "nplRatio": 3.3, "conversionRate": 1.7 },
+    { "month": "2025-11", "averageRate": 7.5, "volume": 148000000, "margin": 2.9, "nplRatio": 3.3, "conversionRate": 1.8 },
+    { "month": "2025-12", "averageRate": 7.45, "volume": 132000000, "margin": 2.9, "nplRatio": 3.2, "conversionRate": 1.8 },
+    { "month": "2026-01", "averageRate": 7.4, "volume": 150000000, "margin": 2.85, "nplRatio": 3.2, "conversionRate": 1.9 },
+    { "month": "2026-02", "averageRate": 7.35, "volume": 155000000, "margin": 2.85, "nplRatio": 3.2, "conversionRate": 1.9 },
+    { "month": "2026-03", "averageRate": 7.3, "volume": 158000000, "margin": 2.8, "nplRatio": 3.1, "conversionRate": 2.0 },
+    { "month": "2026-04", "averageRate": 7.25, "volume": 160000000, "margin": 2.8, "nplRatio": 3.1, "conversionRate": 2.0 },
+    { "month": "2026-05", "averageRate": 7.2, "volume": 162000000, "margin": 2.8, "nplRatio": 3.1, "conversionRate": 2.1 }
+  ]
+}
